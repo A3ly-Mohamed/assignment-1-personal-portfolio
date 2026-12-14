@@ -1,0 +1,192 @@
+body {
+    background-color: whitesmoke;
+}
+
+.container {
+    width: 70%;
+    margin: auto;
+}
+
+.header .container {
+    margin-top: 20px;
+    background-color: midnightblue;
+    color: white;
+    padding: 30px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.header-links {
+    margin-top: 30px;
+}
+
+.header-links a {
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin: 5px;
+    background-color: slategray;
+    border-radius: 30px;
+    display: inline-block;
+}
+
+
+.about-me .container {
+    background-color: white;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 20px;
+}
+
+.about-me h2 {
+    color: midnightblue;
+}
+
+.about-me-content {
+    margin-top: 20px;
+}
+
+.about-me-image {
+    float: left;
+    width: 150px;
+}
+
+.about-me-image img {
+    width: 120px;
+    border-radius: 50%;
+}
+
+.about-me-text {
+    margin: 30px auto;
+    line-height: 2;
+}
+
+#about-me-span {
+    color: midnightblue;
+}
+
+.about-me-link {
+    background-color: royalblue;
+    color: white;
+    text-decoration: none;
+    padding: 10px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+.clear-fix {
+    clear: both;
+}
+
+
+.my-skills .container {
+    background-color: white;
+    padding: 30px;
+    margin-top: 30px;
+    border-radius: 20px;
+}
+
+.my-skills h2 {
+    color: midnightblue;
+}
+
+.my-skills p {
+    margin-bottom: 20px;
+}
+
+.my-skills .skills-wrapper {
+    float: left;
+    width: 22%;
+    margin-right: 3%;
+    box-sizing: border-box;
+}
+
+
+.skills-wrapper .skill {
+    background-color: ghostwhite;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+.my-skills .skill-head {
+    color: steelblue;
+}
+
+
+
+.experience .container {
+    margin-top: 30px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.experience .container h2 {
+    color: midnightblue;
+}
+
+.experience .card {
+    background-color: ghostwhite;
+    padding: 20px 15px 30px;
+    border-radius: 15px;
+    margin-top: 25px;
+    border-left: 5px solid steelblue;
+}
+
+.experience .card-image {
+    float: left;
+    width: 100px;
+    padding: 10px;
+    box-sizing: border-box;
+    margin-right: 20px;
+    background-color: white;
+    border-radius: 10px;
+    border: 1px solid lightgray;
+}
+
+.card-image img {
+    width: 100%;
+}
+
+.card-information {
+    float: left;
+}
+
+.card-information h4 {
+    color: steelblue;
+}
+
+
+.contact-me .container {
+    background-color: midnightblue;
+    border-radius: 10px;
+    padding: 20px;
+    color: white;
+    margin-top: 30px;
+}
+
+.contact-me p {
+    margin-top: 20px;
+}
+
+.contact-me-links a {
+    background-color: gray;
+    padding: 15px;
+    margin: 15px 5px 20px;
+    display: inline-block;
+    text-decoration: none;
+    border-radius: 10px;
+    color: white;
+}
+
+.copy-righting .container {
+    text-align: center;
+    background-color: navy;
+    padding: 20px;
+    color: white;
+    margin-top: 30px;
+}
+
+.copy-righting-span {
+    color: steelblue;
+}
